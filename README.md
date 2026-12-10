@@ -193,7 +193,7 @@ Outside work, I build and deploy **Generative AI and LLM applications** using **
 
 ## 💼 Professional Experience
 
-### Application Engineer — Novius Technologies India Pvt. Ltd.
+### Associate Application Engineer (AI/ML) — Novius Technologies India Pvt. Ltd.
 
 **Feb 2025 – Present | Pune, India**
 
