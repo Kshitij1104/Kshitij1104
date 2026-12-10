@@ -1,5 +1,3 @@
-<div align="center">
-
 # Hi, I'm Kshitij Bobade 👋
 
 ### AI Engineer | Generative AI | LLMs | RAG | Python | SQL
@@ -12,8 +10,6 @@
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
-
-</div>
 
 ---
 
@@ -103,8 +99,6 @@ Outside work, I build and deploy **Generative AI and LLM applications** using **
 ### 🌐 WebFix AI: Autonomous AI Website Auditor
 
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kshitij1104/WebFix_AI)
-<!-- Add your live demo badge here once you have the Render URL:
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Render-46E3B7?style=flat-square&logo=render&logoColor=white)](YOUR_RENDER_URL) -->
 
 > Autonomous AI website auditor using LangGraph, MCP, RAG, Playwright and a fine-tuned Qwen model for SEO, performance, interaction and structural analysis. Dockerized and deployed on Render.
 
@@ -157,6 +151,45 @@ Outside work, I build and deploy **Generative AI and LLM applications** using **
 
 ---
 
+### ⚡ Semantic Cache for an FAQ Bot
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kshitij1104/Semantic-Cache-FAQ)
+
+> Built a semantic caching system for an English/Hinglish support bot using exact matching and embedding-based similarity retrieval to reduce unnecessary LLM calls while maintaining reliable responses.
+
+**Highlights**
+
+- ⚡ Implemented **exact-match and embedding-based lookup** with per-tenant isolation, LRU eviction, heap-based TTL, and single-flight handling of concurrent cache misses
+- 🧠 Evaluated **2 embedding models on 100 labelled questions**, including negation traps
+- 🎯 Achieved a **12% cache hit rate with 0 false hits** through threshold tuning in a simulated LLM setup
+- 🛡️ Added a negation guard that roughly halved false hits, along with PII bypass and log redaction
+- 📊 Benchmarked NumPy, FAISS, and HNSW up to **50k entries**, with approximately **0.5 ms vs. 7–14 ms per query**
+- 🧪 Implemented **73 automated tests**
+
+**Stack:** Python · Sentence Transformers · FAISS · NumPy · pytest · Semantic Search · Embeddings
+
+---
+
+### ⚖️ LLM-as-a-Judge Audit
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kshitij1104/llm-judge-audit)
+
+> An empirical evaluation project auditing LLM-as-a-Judge reliability against blind human grading, investigating position bias, nondeterminism, inter-model agreement, and answer-length preference.
+
+**Highlights**
+
+- 📊 Audited an LLM judge on **30 Python/SQL answer pairs**, across **350 judge calls and 2 model families**
+- 🎯 Measured human agreement at **11/30 (Cohen's kappa: 0.11)**, barely above chance
+- 🔄 Investigated position bias: swapping answer order changed **15/30 verdicts**, including 3 true reversals, compared with 9/30 changes on identical reruns
+- 🤝 Found that judges from different model families agreed on **23/30 pairs (kappa: 0.47)**
+- 📈 Identified longer-answer preference of **72–80%** among model judges versus 57% for human graders
+- 🧪 Ablated **3 mitigation strategies with 95% confidence intervals**; none showed statistically significant improvements
+- ⚙️ Built a resumable Python pipeline with SQLite content-hash caching, token-bucket rate limiting, backoff retries, and validated JSON outputs
+- ✅ Implemented **10 unit tests**
+
+**Stack:** Python · Groq API · SQLite · LLM Evaluation · Cohen's Kappa · Statistical Analysis · JSON Validation
+
+---
 
 ## 💼 Professional Experience
 
