@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-I'm an **AI Engineer** based in Pune, India, with 2 years of experience building and supporting production **Python and SQL** systems for AI-enabled railway monitoring, serving internal teams and clients.
+I'm an **Associate Application Engineer (AI/ML)** based in Pune, India, with 2 years of experience building and supporting production **Python and SQL** systems for AI-enabled railway monitoring, serving internal teams and clients.
 
 At **Novius Technologies India Pvt. Ltd.**, I build ETL pipelines and server-hosted dashboards, optimize MSSQL queries, deploy to production servers, and handle bug triage and client support calls.
 
