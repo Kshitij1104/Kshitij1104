@@ -25,7 +25,7 @@ I came into AI from a mechanical engineering degree, so I care about reliability
 
 ### 🎯 Open To
 
-**AI/ML Engineer · Generative AI Engineer · LLM Application Developer · Machine Learning Engineer**
+**AI Engineer · Generative AI Engineer · LLM Application Developer · Machine Learning Engineer**
 
 ---
 
