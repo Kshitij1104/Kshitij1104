@@ -1,6 +1,6 @@
 # Hi, I'm Kshitij Bobade 👋
 
-### AI/ML Engineer | LLM Apps, RAG & Agentic AI | Computer Vision in Production | Python
+### Associate Application Engineer (AI/ML) | AI, LLM Apps, RAG & Agentic AI | Computer Vision in Production | Python
 
 <p>
   <a href="https://linkedin.com/in/kshitij-bobade">
